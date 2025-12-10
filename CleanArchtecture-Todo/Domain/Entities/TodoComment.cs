@@ -5,11 +5,11 @@ namespace CleanArchtecture_Todo.Domain.Entities
 {
     public class TodoComment : BaseEntity
     {
-        public string Content { get; private set; }
-        public string UserId { get; private set; }
+        public string Content { get; private set; } = null!;
+        public string UserId { get; private set; } = null!;
         public string? AuthorName { get; private set; }
         public Guid TodoId { get; private set; }
-        public Todo Todo { get; private set; }
+        public Todo Todo { get; private set; } = null!;
 
         private TodoComment() { }
 

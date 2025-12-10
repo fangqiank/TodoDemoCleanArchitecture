@@ -5,13 +5,13 @@ namespace CleanArchtecture_Todo.Domain.Entities
 {
     public class TodoAttachment : BaseEntity
     {
-        public string FileName { get; private set; }
-        public string FilePath { get; private set; }
-        public string ContentType { get; private set; }
+        public string FileName { get; private set; } = null!;
+        public string FilePath { get; private set; } = null!;
+        public string ContentType { get; private set; } = null!;
         public long FileSize { get; private set; }
-        public string UserId { get; private set; }
+        public string UserId { get; private set; } = null!;
         public Guid TodoId { get; private set; }
-        public Todo Todo { get; private set; }
+        public Todo Todo { get; private set; } = null!;
 
         private TodoAttachment() { }
 

@@ -10,12 +10,12 @@ namespace CleanArchtecture_Todo.Domain.Entities
     public class Todo : BaseEntity, IAggregateRoot
     {
         // ========== 聚合根属性 ==========
-        public string Title { get; private set; }
+        public string Title { get; private set; } = null!;
         public string? Description { get; private set; }
         public TodoStatus Status { get; private set; }
         public PriorityLevel Priority { get; private set; }
         public DateTime? DueDate { get; private set; }
-        public string OwnerId { get; private set; }
+        public string OwnerId { get; private set; } = null!;
 
         // 新增归档相关属性
         public bool IsArchived { get; private set; }

@@ -10,7 +10,7 @@ namespace CleanArchtecture_Todo.Domain.Entities
         // 导航属性（只在聚合内部使用）
         public Todo Todo { get; private set; } = null!;
 
-        public string Description { get; private set; }
+        public string Description { get; private set; } = null!;
         public bool IsCompleted { get; private set; }
         public DateTime? CompletedAt { get; private set; }
         public int Order { get; private set; }

@@ -1,4 +1,4 @@
-﻿using MediatR;
+﻿using CleanArchitecture.Mediator;
 
 namespace CleanArchtecture_Todo.Domain.Common.Interfaces
 {
